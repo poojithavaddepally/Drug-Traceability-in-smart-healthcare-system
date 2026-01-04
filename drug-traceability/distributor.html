@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Distributor | MedChain</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">MedChain</div>
+  <a href="distributor.html" class="nav-item role-distributor">🚚 Distributor</a>
+  <a href="verify.html" class="nav-item">🔍 Verify Drug</a>
+  <a href="index.html" class="nav-item logout">⏏ Logout</a>
+</div>
+
+<div class="main">
+  <div class="breadcrumb" id="breadcrumb"></div>
+
+  <div class="card">
+    <h2>Transfer Drug</h2>
+
+    <input id="distPid" placeholder="Product ID">
+    <button onclick="sendToRetailer(document.getElementById('distPid').value)">
+      Send to Retailer
+    </button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

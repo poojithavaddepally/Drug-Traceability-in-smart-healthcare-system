@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Verify Drug | MedChain</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">MedChain</div>
+  <a href="verify.html" class="nav-item">🔍 Verify Drug</a>
+  <a href="index.html" class="nav-item logout">⏏ Home</a>
+</div>
+
+<div class="main">
+  <div class="breadcrumb">Consumer / Drug Verification</div>
+
+  <div class="card">
+    <h2>Verify Drug Authenticity</h2>
+
+   
+    <div class="status success" style="margin-bottom:20px">
+      ℹ️ No login required. Any consumer can verify a drug using its Product ID.
+    </div>
+
+    <input id="pid" placeholder="Enter Product ID (e.g. PCM1001)">
+    <button onclick="verifyDrug()">Verify Drug</button>
+
+    <div id="result" style="margin-top:20px"></div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
